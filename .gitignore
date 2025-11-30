@@ -1,0 +1,6 @@
+*__pycache__/
+*_init__.py
+data/images/
+data/images_rgb/
+src/coco_caption/
+venv/
